@@ -25,7 +25,31 @@ An online Placement Portal developed specifically for BVRIT students and the Pla
 
 ---
 
-**Images**
+# 📷 Images
+
+### 🧑‍🎓 Create Account
+
+<img src="https://github.com/SANDIRIAMULYA/placementmanagement-website/blob/e46d08cf69b871f9d1be3c61dbfeaf5bca604b27/Screenshot%202024-06-12%20214803.png?raw=true" width="500"/>
+
+---
+
+### 🏠 Home Page
+
+<img src="https://github.com/SANDIRIAMULYA/placementmanagement-website/blob/e46d08cf69b871f9d1be3c61dbfeaf5bca604b27/Screenshot%202024-06-12%20215924.png?raw=true" width="500"/>
+
+---
+
+### 📊 Placement Analysis
+
+<img src="https://github.com/SANDIRIAMULYA/placementmanagement-website/blob/e46d08cf69b871f9d1be3c61dbfeaf5bca604b27/Screenshot%202024-06-12%20220204.png?raw=true" width="500"/>
+
+---
+
+### ✏️ Profile Update Requests
+
+<img src="https://github.com/SANDIRIAMULYA/placementmanagement-website/blob/e46d08cf69b871f9d1be3c61dbfeaf5bca604b27/Screenshot%202024-06-12%20221639.png?raw=true" width="500"/>
+
+---
 
 
 ## 📁 Folder Structure (Main Files)
